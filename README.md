@@ -27,8 +27,11 @@ The keyboard comes from a **DreamGear PS keyboard** (the small add-on keyboard m
 
 
 ## Support the project
- 
-If you like this project and want to support future builds:
+
+
+
+If you like this project, you can support me by [purchasing the model on Cults3D]([LINK](https://cults3d.com/en/3d-model/gadget/blackberry-style-keyboard-dock-for-samsung-a34-5g)) ❤️
+or donating via crypto:
  
 | Coin | Network | Address |
 |------|---------|---------|
