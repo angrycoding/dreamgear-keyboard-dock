@@ -8,6 +8,10 @@ The keyboard comes from a **DreamGear PS keyboard** (the small add-on keyboard m
 
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/c03b73cf-e699-4e7c-9cda-9dba4cbb2298" />
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/5232f48c-802c-4ded-a5db-9fd64681ad36" />
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/1ed6d8fd-163d-4e22-a3bd-389aa7adc4c5" />
+
  
 > 💬 Discussion and more photos: [Reddit post on r/blackberry](https://www.reddit.com/r/blackberry/comments/1yloqpr/built_a_3dprinted_blackberrystyle_keyboard_dock/)
  
