@@ -2,7 +2,7 @@
  
 A 3D-printed dock that turns a modern smartphone into a BlackBerry-style device with a real physical QWERTY keyboard.
  
-The keyboard comes from a **DreamGear PS keyboard** (the small add-on keyboard made for PlayStation controllers). It gets pulled out of its original shell and mounted in a custom printed body that holds the phone above it.
+The keyboard comes from a **DreamGear PS keyboard** (the small add-on keyboard made for PlayStation controllers https://www.cartft.com/en/catalog/il/478). It gets pulled out of its original shell and mounted in a custom printed body that holds the phone above it.
  
 <img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/39b8753b-5cf2-4599-9e48-f1c457f078d1" />
 
